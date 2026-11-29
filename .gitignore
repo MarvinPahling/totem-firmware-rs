@@ -1,3 +1,5 @@
 target/
 .DS_Store
 .ruff_cache/
+*.lck
+*.kicad_sch-bak
