@@ -248,6 +248,7 @@ pub struct Engine<'k, const L: usize> {
     keymap: &'k Keymap<L>,
     layers: LayerState,
     held: [Action; KEY_COUNT],     // action resolved at press time; NoOp when not held
+    pressed: [bool; KEY_COUNT],   // physical down-state, including NoOp actions
     order: PressOrder,             // held Key actions, oldest first, max 38
     last_keyboard: KeyboardReport,
     last_consumer: ConsumerReport,
@@ -264,6 +265,8 @@ impl<'k, const L: usize> Engine<'k, L> {
 ```
 
 Rules for `process`:
+
+`pressed` tracks physical down-state separately from `held`: a held `NoOp` action is otherwise indistinguishable from a key that is not held, so the bitmap is required for duplicate-event suppression.
 
 1. A press of a key that is already held, or a release of a key that is not held, returns `Output::default()`.
 2. On press, the engine resolves the action with `resolve` and stores it in `held[key]`. On release, it uses the stored action, not a fresh lookup. Reason: a key pressed on layer 1 must release its layer-1 action even if layer 1 turned off in between; otherwise keys stick.
