@@ -17,6 +17,7 @@ impl Debouncer {
         }
     }
     /// Accepts a raw scan and returns stable bits changed on this scan.
+    #[must_use]
     #[expect(
         clippy::indexing_slicing,
         reason = "the scan counter is bounded by MATRIX_SLOTS"
@@ -102,9 +103,9 @@ mod release_bounce_tests {
         let mut debouncer = Debouncer::new(2);
         let mut pressed = MatrixBits::EMPTY;
         pressed.set(key, true);
-        debouncer.update(pressed);
-        debouncer.update(pressed);
-        debouncer.update(pressed);
+        let _ = debouncer.update(pressed);
+        let _ = debouncer.update(pressed);
+        let _ = debouncer.update(pressed);
         assert!(debouncer.update(MatrixBits::EMPTY).get(key));
         assert!(!debouncer.is_settled());
         assert!(debouncer.update(pressed).is_empty());

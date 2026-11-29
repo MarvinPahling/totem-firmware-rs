@@ -36,6 +36,7 @@ pub struct Output {
     pub command: Option<Command>,
 }
 /// Keyboard state machine over a fixed keymap.
+#[derive(Debug)]
 pub struct Engine<'k, const L: usize> {
     keymap: &'k Keymap<L>,
     layers: LayerState,
@@ -61,6 +62,7 @@ impl<'k, const L: usize> Engine<'k, L> {
         }
     }
     /// Processes a press or release, suppressing duplicate events.
+    #[must_use]
     #[expect(
         clippy::indexing_slicing,
         reason = "KeyIndex guarantees indices below KEY_COUNT and order lengths are bounded"
@@ -286,7 +288,7 @@ mod scenarios {
                 keys: [KeyCode(0); 6]
             })
         );
-        engine.process(event(1, false));
+        let _ = engine.process(event(1, false));
         assert_eq!(
             engine.process(event(0, true)).keyboard,
             Some(KeyboardReport {
@@ -330,7 +332,7 @@ mod scenarios {
         let map = Keymap::new([base, upper]);
         let mut engine = Engine::new(&map);
         for key in 0..7 {
-            engine.process(event(key, true));
+            let _ = engine.process(event(key, true));
         }
         assert_eq!(
             engine.current().0.keys,
@@ -343,17 +345,17 @@ mod scenarios {
                 KeyCode(9)
             ]
         );
-        engine.process(event(0, false));
+        let _ = engine.process(event(0, false));
         assert_eq!(engine.current().0.keys[5], KeyCode(10));
         for key in 1..7 {
-            engine.process(event(key, false));
+            let _ = engine.process(event(key, false));
         }
-        engine.process(event(7, true));
+        let _ = engine.process(event(7, true));
         assert_eq!(
             engine.process(event(8, true)).keyboard.unwrap().keys[0],
             KeyCode(0x4f)
         );
-        engine.process(event(7, false));
+        let _ = engine.process(event(7, false));
         assert_eq!(
             engine.process(event(8, false)).keyboard.unwrap(),
             KeyboardReport::EMPTY
@@ -361,11 +363,69 @@ mod scenarios {
     }
 
     #[test]
-    fn consumer_commands_and_right_release_are_cached_correctly() {
+    fn held_noop_suppresses_duplicate_press_after_layer_change() {
+        let mut base = [Action::NoOp; KEY_COUNT];
+        let mut upper = [Action::Transparent; KEY_COUNT];
+        base[1] = Action::MomentaryLayer(LayerId(1));
+        upper[0] = Action::Key {
+            mods: Mods(0),
+            code: KeyCode(4),
+        };
+        let keymap = Keymap::new([base, upper]);
+        let mut engine = Engine::new(&keymap);
+
+        assert_eq!(engine.process(event(0, true)), Output::default());
+        assert_eq!(engine.process(event(1, true)), Output::default());
+        assert_eq!(engine.process(event(0, true)), Output::default());
+        assert_eq!(engine.process(event(0, false)), Output::default());
+        let _ = engine.process(event(1, false));
+    }
+
+    #[test]
+    fn consumer_press_and_release_emit_usage_reports() {
         let mut base = [Action::NoOp; KEY_COUNT];
         base[0] = Action::Consumer(ConsumerUsage(0x00cd));
+        let keymap = Keymap::new([base]);
+        let mut engine = Engine::new(&keymap);
+
+        let press = engine.process(event(0, true));
+        let release = engine.process(event(0, false));
+
+        assert_eq!(press.consumer, Some(ConsumerReport(ConsumerUsage(0xcd))));
+        assert_eq!(release.consumer, Some(ConsumerReport(ConsumerUsage(0))));
+    }
+
+    #[test]
+    fn bootloader_duplicate_press_and_release_emit_one_command() {
+        let mut base = [Action::NoOp; KEY_COUNT];
         base[1] = Action::Bootloader;
+        let keymap = Keymap::new([base]);
+        let mut engine = Engine::new(&keymap);
+
+        let first_press = engine.process(event(1, true));
+        let duplicate_press = engine.process(event(1, true));
+        let release = engine.process(event(1, false));
+
+        assert_eq!(first_press.command, Some(Command::EnterBootloader));
+        assert_eq!(duplicate_press, Output::default());
+        assert_eq!(release, Output::default());
+    }
+
+    #[test]
+    fn clear_host_bond_key_emits_command_on_press() {
+        let mut base = [Action::NoOp; KEY_COUNT];
         base[2] = Action::ClearHostBond;
+        let keymap = Keymap::new([base]);
+        let mut engine = Engine::new(&keymap);
+
+        let output = engine.process(event(2, true));
+
+        assert_eq!(output.command, Some(Command::ClearHostBond));
+    }
+
+    #[test]
+    fn release_right_half_keeps_left_report_and_suppresses_late_right_release() {
+        let mut base = [Action::NoOp; KEY_COUNT];
         base[3] = Action::Key {
             mods: Mods(0),
             code: KeyCode(4),
@@ -374,28 +434,31 @@ mod scenarios {
             mods: Mods(0),
             code: KeyCode(5),
         };
-        let map = Keymap::new([base]);
-        let mut engine = Engine::new(&map);
-        assert_eq!(
-            engine.process(event(0, true)).consumer,
-            Some(ConsumerReport(ConsumerUsage(0xcd)))
-        );
-        assert_eq!(
-            engine.process(event(0, false)).consumer,
-            Some(ConsumerReport(ConsumerUsage(0)))
-        );
-        assert_eq!(
-            engine.process(event(1, true)).command,
-            Some(Command::EnterBootloader)
-        );
-        assert_eq!(
-            engine.process(event(2, true)).command,
-            Some(Command::ClearHostBond)
-        );
-        engine.process(event(3, true));
-        engine.process(event(5, true));
+        let keymap = Keymap::new([base]);
+        let mut engine = Engine::new(&keymap);
+
+        let _ = engine.process(event(3, true));
+        let _ = engine.process(event(5, true));
         let output = engine.release_side(Side::Right, Millis(1));
-        assert_eq!(output.keyboard.unwrap().keys[0], KeyCode(4));
+
+        assert_eq!(
+            output,
+            Output {
+                keyboard: Some(KeyboardReport {
+                    mods: Mods(0),
+                    keys: [
+                        KeyCode(4),
+                        KeyCode(0),
+                        KeyCode(0),
+                        KeyCode(0),
+                        KeyCode(0),
+                        KeyCode(0)
+                    ],
+                }),
+                consumer: None,
+                command: None,
+            }
+        );
         assert_eq!(engine.process(event(5, false)), Output::default());
     }
 }

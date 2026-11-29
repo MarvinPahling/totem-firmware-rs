@@ -75,27 +75,27 @@ pub const BLE_CONSUMER_REPORT_ID: u8 = 2;
 const fn make_ble() -> [u8; 92] {
     let mut a = [0; 92];
     let mut i = 0;
-    while i < 5 {
+    while i < 6 {
         a[i] = USB_KEYBOARD_DESCRIPTOR[i];
         i += 1;
     }
-    a[5] = 0x85;
-    a[6] = 1;
-    let mut k = 5;
+    a[6] = 0x85;
+    a[7] = BLE_KEYBOARD_REPORT_ID;
+    let mut k = 6;
     while k < 65 {
         a[k + 2] = USB_KEYBOARD_DESCRIPTOR[k];
         k += 1;
     }
     let mut j = 0;
-    while j < 5 {
+    while j < 6 {
         a[67 + j] = USB_CONSUMER_DESCRIPTOR[j];
         j += 1;
     }
-    a[72] = 0x85;
-    a[73] = 2;
-    let mut n = 5;
+    a[73] = 0x85;
+    a[74] = BLE_CONSUMER_REPORT_ID;
+    let mut n = 6;
     while n < 23 {
-        a[74 + n - 5] = USB_CONSUMER_DESCRIPTOR[n];
+        a[75 + n - 6] = USB_CONSUMER_DESCRIPTOR[n];
         n += 1;
     }
     a
@@ -104,7 +104,7 @@ const fn make_ble() -> [u8; 92] {
 mod tests {
     use super::*;
     #[test]
-    fn report_serialization_and_descriptor_sizes() {
+    fn hid_report_bytes_and_ble_descriptor_match_layout() {
         assert_eq!(
             KeyboardReport {
                 mods: Mods(3),
@@ -124,11 +124,22 @@ mod tests {
         assert_eq!(USB_KEYBOARD_DESCRIPTOR.len(), 65);
         assert_eq!(USB_CONSUMER_DESCRIPTOR.len(), 23);
         assert_eq!(BLE_REPORT_MAP.len(), 92);
-        assert_eq!(&BLE_REPORT_MAP[5..7], &[0x85, 1]);
-        assert_eq!(&BLE_REPORT_MAP[72..74], &[0x85, 2]);
-        assert_eq!(&BLE_REPORT_MAP[..5], &USB_KEYBOARD_DESCRIPTOR[..5]);
-        assert_eq!(&BLE_REPORT_MAP[7..67], &USB_KEYBOARD_DESCRIPTOR[5..65]);
-        assert_eq!(&BLE_REPORT_MAP[67..72], &USB_CONSUMER_DESCRIPTOR[..5]);
-        assert_eq!(&BLE_REPORT_MAP[74..92], &USB_CONSUMER_DESCRIPTOR[5..23]);
+        assert_eq!(
+            &BLE_REPORT_MAP,
+            &[
+                &USB_KEYBOARD_DESCRIPTOR[..6],
+                &[0x85, BLE_KEYBOARD_REPORT_ID],
+                &USB_KEYBOARD_DESCRIPTOR[6..],
+                &USB_CONSUMER_DESCRIPTOR[..6],
+                &[0x85, BLE_CONSUMER_REPORT_ID],
+                &USB_CONSUMER_DESCRIPTOR[6..],
+            ]
+            .concat()
+            .as_slice()
+        );
+        assert_eq!(&BLE_REPORT_MAP[6..8], &[0x85, 1]);
+        assert_eq!(&BLE_REPORT_MAP[73..75], &[0x85, 2]);
+        assert_eq!(&BLE_REPORT_MAP[4..6], &[0xA1, 0x01]);
+        assert_eq!(&BLE_REPORT_MAP[71..73], &[0xA1, 0x01]);
     }
 }

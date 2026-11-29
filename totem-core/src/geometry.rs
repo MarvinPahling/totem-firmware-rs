@@ -215,10 +215,7 @@ pub fn diff_events(
         if before == after {
             None
         } else {
-            let key = match side {
-                Side::Left => left_key(pos),
-                Side::Right => right_key(pos),
-            }?;
+            let key = KeyIndex::from_matrix(side, pos);
             Some(KeyEvent {
                 key,
                 pressed: after,
@@ -226,42 +223,6 @@ pub fn diff_events(
             })
         }
     })
-}
-#[expect(
-    clippy::indexing_slicing,
-    reason = "the loop is bounded by the fixed layout length"
-)]
-#[expect(
-    clippy::cast_possible_truncation,
-    reason = "the loop visits only 38 entries"
-)]
-fn left_key(pos: MatrixPos) -> Option<KeyIndex> {
-    let mut i = 0;
-    while i < 38 {
-        if LAYOUT[i].0 == Side::Left && LAYOUT[i].1 == pos.row && LAYOUT[i].2 == pos.col {
-            return KeyIndex::new(i as u8);
-        }
-        i += 1;
-    }
-    None
-}
-#[expect(
-    clippy::indexing_slicing,
-    reason = "the loop is bounded by the fixed layout length"
-)]
-#[expect(
-    clippy::cast_possible_truncation,
-    reason = "the loop visits only 38 entries"
-)]
-fn right_key(pos: MatrixPos) -> Option<KeyIndex> {
-    let mut i = 0;
-    while i < 38 {
-        if LAYOUT[i].0 == Side::Right && LAYOUT[i].1 == pos.row && LAYOUT[i].2 == pos.col {
-            return KeyIndex::new(i as u8);
-        }
-        i += 1;
-    }
-    None
 }
 
 #[cfg(test)]
@@ -284,18 +245,65 @@ mod tests {
         assert!(MatrixPos::from_index(16).is_none());
     }
     #[test]
-    fn matrix_bits_clear_reserved_bits_and_diff_order_is_matrix_order() {
+    fn matrix_bits_mask_reserved_positions() {
         assert_eq!(
             MatrixBits::from_raw(u32::MAX).raw(),
             MatrixBits::SWITCH_MASK
         );
+    }
+
+    #[test]
+    fn diff_events_preserve_matrix_order_for_press_and_release_on_both_sides() {
         let old = MatrixBits::EMPTY;
         let new = MatrixBits::from_raw((1 << 4) | 1 | (1 << 16));
         let events: Vec<_> = diff_events(Side::Right, old, new, Millis(9)).collect();
         assert_eq!(
-            events.iter().map(|e| e.key.get()).collect::<Vec<_>>(),
-            [9, 5]
+            events,
+            [
+                KeyEvent {
+                    key: KeyIndex::new(9).expect("valid key"),
+                    pressed: true,
+                    at: Millis(9)
+                },
+                KeyEvent {
+                    key: KeyIndex::new(5).expect("valid key"),
+                    pressed: true,
+                    at: Millis(9)
+                },
+            ]
         );
-        assert!(events.iter().all(|e| e.pressed && e.at == Millis(9)));
+
+        let releases: Vec<_> = diff_events(Side::Left, new, old, Millis(10)).collect();
+        assert_eq!(
+            releases,
+            [
+                KeyEvent {
+                    key: KeyIndex::new(0).expect("valid key"),
+                    pressed: false,
+                    at: Millis(10)
+                },
+                KeyEvent {
+                    key: KeyIndex::new(4).expect("valid key"),
+                    pressed: false,
+                    at: Millis(10)
+                },
+            ]
+        );
+        let left_presses: Vec<_> = diff_events(Side::Left, old, new, Millis(11)).collect();
+        assert_eq!(
+            left_presses
+                .iter()
+                .map(|event| event.key.get())
+                .collect::<Vec<_>>(),
+            [0, 4]
+        );
+        let right_releases: Vec<_> = diff_events(Side::Right, new, old, Millis(12)).collect();
+        assert_eq!(
+            right_releases
+                .iter()
+                .map(|event| (event.key.get(), event.pressed))
+                .collect::<Vec<_>>(),
+            [(9, false), (5, false)]
+        );
     }
 }

@@ -8,6 +8,7 @@ rust-version = "1.100"
 
 [lints.rust]
 unsafe_code = "forbid"
+missing_debug_implementations = "warn"
 missing_docs = "warn"
 unsafe_op_in_unsafe_fn = "deny"
 unused_qualifications = "warn"
