@@ -1,0 +1,6810 @@
+(export
+	(version "E")
+	(design
+		(source "/Users/marvin/totem-firmware-rust/TOTEM/PCB/totem_0-3/totem_0_3.kicad_sch")
+		(date "2026-11-29T13:16:10")
+		(tool "Eeschema 10.0.6")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "TOTEM split keyboard")
+				(company)
+				(rev "0.3")
+				(date "2022-11-09")
+				(source "totem_0_3.kicad_sch")
+				(comment
+					(number "1")
+					(value "made by GEIST")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "BAT+1")
+			(value "+")
+			(footprint "TOTEMlib:BatteryPad")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:BatteryPad")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole_Pad")
+				(description "Mounting Hole with connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*Pad*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "12dbc54d-5f97-4591-b70c-034f3004e063")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "BAT+2")
+			(value "+")
+			(footprint "TOTEMlib:BatteryPad")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:BatteryPad")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole_Pad")
+				(description "Mounting Hole with connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*Pad*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "969fece3-d6b6-4c0e-912f-511bd3a6f57d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "BATGND1")
+			(value "-")
+			(footprint "TOTEMlib:BatteryPad")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:BatteryPad")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole_Pad")
+				(description "Mounting Hole with connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*Pad*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1f41b422-2585-4a05-88b0-cae50dd11d90")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "BATGND2")
+			(value "-")
+			(footprint "TOTEMlib:BatteryPad")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:BatteryPad")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole_Pad")
+				(description "Mounting Hole with connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*Pad*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6bc50ba9-569d-46aa-a1e8-9ac691019328")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL1")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3d5706d4-8a83-40fe-ad53-28aed75b6ccd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL2")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "46a414b9-c361-4e31-87a0-607dbb9be869")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL3")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8103b9ef-2e48-40de-be51-474326d12e80")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL4")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e6662c5c-32ba-48de-9a5a-6607016bf7db")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL5")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6162a4a1-fa30-493d-a96f-6bb9f5319f86")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL6")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "afc2fb9c-bdd6-43db-beb8-23a29d4ce1c9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL7")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7c7f784f-16c6-4297-a105-9303c017a4ec")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL8")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bac1502a-74b5-4609-8eaa-29694307964b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL9")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ec3a2eaf-bae2-4641-9a82-2da46fcf2dbc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL10")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "761aa511-f4de-47b7-9e61-3c2dff673830")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL11")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bbcb3168-a8d3-4564-a30f-65f64ff2e772")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL12")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f9782b40-65bd-459d-af73-1f7a6e15753f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL13")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "be9c759d-e75a-4158-8dd6-287e794f853f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL14")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4f7471ad-951c-4e22-8984-1d129c214ad0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL15")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "99a2d487-14b9-4c25-b65f-1d836a2ae212")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL16")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9415ffe6-9025-4e3d-a4e4-0b21b8020eff")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL17")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b8999f51-ea03-4bf5-8826-3942831a1a55")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL18")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "792cc0a5-5ed8-4b07-a6c1-2b299d8e2781")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DL19")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00e85cd7-e849-4534-ad47-922d7c270d3c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR1")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bc0df70f-588a-437e-a171-74276dcf71c0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR2")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c3d66f38-5323-4563-88b0-f109e458daa6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR3")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8add15c3-9f13-41ba-951f-afa408a34698")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR4")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6177cb95-1d6b-4626-bf93-4dd690b06640")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR5")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2049f43b-0dfb-41f8-af29-a4610ead0330")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR6")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "116bd728-1df9-4eb3-ad94-e3c25f76b39c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR7")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cb44313d-09f1-476c-a817-e57348c2f4f4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR8")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bef0d294-33d4-404c-82de-6d7dd7adadb5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR9")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "95ede545-837c-4280-9e34-4ef8f423d282")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR10")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fb7d72dc-4937-4419-9d04-2973a027352f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR11")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9aa88982-c03a-49e3-9c8f-1ba81c56a24a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR12")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b289d766-98af-4352-848b-66c059b6a09b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR13")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "61f865f8-1314-4b18-9726-93b4808bfd3b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR14")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3985e498-225a-47ec-980f-eb416480f4d3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR15")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "52a88154-55a0-48f8-8f5f-8573aa17a32f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR16")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4138571c-cde3-408b-aaf5-510299406ff2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR17")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "89499308-8f91-4543-a640-174b101387ca")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR18")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c3c08baa-1303-4baa-b18e-4b359ca34210")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DR19")
+			(value "D_Small")
+			(footprint "TOTEMlib:Diode_SOD123")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Diode_SOD123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Small")
+				(description "Diode, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b715b7a3-3b96-4bf0-a1b0-85a81f55943f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "MJ-4PP-9")
+			(footprint "TOTEMlib:MJ-4PP-9_1side")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:MJ-4PP-9_1side")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "kbd")
+				(part "MJ-4PP-9")
+				(description "4-pin (audio) jack receptable (stereo + 4th pin/TRRS connector), compatible with PJ320A")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "audio jack receptable stereo headphones TRRS connector")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5395e9e2-f4b3-4c61-98a0-34b0f5567d67")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "D")
+						)
+						(pin
+							(num "C")
+						)
+						(pin
+							(num "B")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "MJ-4PP-9")
+			(footprint "TOTEMlib:MJ-4PP-9_1side")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:MJ-4PP-9_1side")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "kbd")
+				(part "MJ-4PP-9")
+				(description "4-pin (audio) jack receptable (stereo + 4th pin/TRRS connector), compatible with PJ320A")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "audio jack receptable stereo headphones TRRS connector")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9e197d31-4eaf-4667-8839-a5e036f15a5f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "D")
+						)
+						(pin
+							(num "C")
+						)
+						(pin
+							(num "B")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "PSW1")
+			(value "SW_SPDT")
+			(footprint "TOTEMlib:MSK12C02")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:MSK12C02")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_SPDT")
+				(description "Switch, single pole double throw")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch single-pole double-throw spdt ON-ON")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0d9456be-cb76-40b7-ad67-ce94e5ac192b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "PSW2")
+			(value "SW_SPDT")
+			(footprint "TOTEMlib:MSK12C02")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:MSK12C02")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_SPDT")
+				(description "Switch, single pole double throw")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch single-pole double-throw spdt ON-ON")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1847e604-69f9-49c9-a46a-d7a53dd32551")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "RSW1")
+			(value "SW_Push")
+			(footprint "TOTEMlib:SKHLLCA010")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:SKHLLCA010")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2e2ddedd-f38d-41a6-b73a-9280bed87228")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "RSW2")
+			(value "SW_Push")
+			(footprint "TOTEMlib:SKHLLCA010")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:SKHLLCA010")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9af80c0e-430f-4118-8c9b-526ca316f83c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL1")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5e311d06-195e-4a2d-a4c1-7c4e25b7ddb0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL2")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "81dfc385-830f-45a4-9fcc-3399962fd8d5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL3")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "163d5821-aa07-471e-b22b-e49095e3cef2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL4")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0f5ac07f-234a-4acf-b4da-b83ccb48d35e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL5")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6fd12a8c-5c7e-4f41-b2bb-d45cbd27615f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL6")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e28c89a1-7a4d-452f-b7e6-182467ec419d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL7")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3788aaff-7f0c-41cb-8ed7-407a2c5e89f7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL8")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4979a6a3-65af-495c-b4ac-729d38b30991")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL9")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6fba75b0-39a7-4b56-a593-53a4f554e12e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL10")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8933b207-3d45-438d-9737-2d98396c3790")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL11")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fab28400-5e19-49a4-a02f-c88a6d26f8c9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL12")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d2b3dd53-07f1-4143-b314-bb07c0cee14e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL13")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8f0c1acd-2a55-4470-9808-977303794092")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL14")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4e163e96-556c-465c-8493-3545e0f10237")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL15")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "882db988-a632-4614-8ad8-e163af292596")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL16")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "05fc8725-f61d-4b54-8306-d836cc2548cb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL17")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "04a14c06-9521-42df-b3e8-937f869d8063")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL18")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e0cb8a5f-ee01-4875-9fd8-c50ec67a9b7f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWL19")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "52da2f04-5e5b-4921-bcb2-c66818eca459")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR1")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ac8fb933-918f-4328-8792-162216336fed")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR2")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "01de4d6e-c1e0-445e-8430-9e80280e9e33")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR3")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "14f4c1a1-6acd-4078-8c5f-14e63352fb8f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR4")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "efe1b761-ec62-4571-9126-f617d7f0daa5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR5")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "454c1be7-cc6e-42c6-b7b3-31541d663405")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR6")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c7594f41-a79f-4d81-a830-ce64b6ab16d2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR7")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5dc0faa8-4beb-49a0-a8ec-2180f5749571")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR8")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "363bd062-b37c-425f-a374-a5a931c036ef")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR9")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bb2628f9-4e71-401f-bbfe-26a08f35f180")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR10")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2cc5edc9-7333-4276-b2c9-1d1c3b580ef6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR11")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fc91e81e-3558-4b44-a7af-8f92aa2a60aa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR12")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2f0fca82-38a1-4975-a497-f81b1e44ac59")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR13")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3b9791c8-0f1f-4fb6-98d7-9ff4d37ad672")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR14")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "760c9c89-9198-4d54-94d3-e07e7203679e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR15")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8e6f801c-4cdf-4c9a-a834-6dd35beeeb41")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR16")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "07cddaad-1ce9-4710-9164-f9c743e2cd7e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR17")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "58f6960f-4538-4bac-a14e-ff48276afadd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR18")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f7e7b1e1-5a5c-4638-831d-6e4748821203")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SWR19")
+			(value "SW_Push_45deg")
+			(footprint "TOTEMlib:Kailh_socket_PG1350_optional")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:Kailh_socket_PG1350_optional")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_45deg")
+				(description "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "535d8890-7668-4f68-ba59-830e14df8588")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "xiao-ble")
+			(footprint "TOTEMlib:xiao-ble-smd-cutout")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:xiao-ble-smd-cutout")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "mcu")
+				(part "xiao-ble")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3922e54c-c35e-4de7-a16c-bbd006a82110")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "xiao-ble")
+			(footprint "TOTEMlib:xiao-ble-smd-cutout")
+			(fields
+				(field
+					(name "Footprint") "TOTEMlib:xiao-ble-smd-cutout")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "mcu")
+				(part "xiao-ble")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "totem_0_3")
+			)
+			(property
+				(name "Sheetfile")
+				(value "totem_0_3.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bfe30030-d132-474f-8a48-c9da4ce6c0ce")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Device")
+			(part "D_Small")
+			(description "Diode, small symbol")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_Small")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Diode, small symbol")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mechanical")
+			(part "MountingHole_Pad")
+			(description "Mounting Hole with connection")
+			(footprints
+				(fp "MountingHole*Pad*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole_Pad")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole with connection")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "Switch")
+			(part "SW_Push")
+			(description "Push button switch, generic, two pins")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, generic, two pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Switch")
+			(part "SW_Push_45deg")
+			(description "Push button switch, normally open, two pins, 45° tilted")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push_45deg")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, normally open, two pins, 45° tilted")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Switch")
+			(part "SW_SPDT")
+			(description "Switch, single pole double throw")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_SPDT")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Switch, single pole double throw")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "C")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "kbd")
+			(part "MJ-4PP-9")
+			(description "4-pin (audio) jack receptable (stereo + 4th pin/TRRS connector), compatible with PJ320A")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "MJ-4PP-9")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "4-pin (audio) jack receptable (stereo + 4th pin/TRRS connector), compatible with PJ320A")
+			)
+			(pins
+				(pin
+					(num "A")
+					(name "")
+					(type "input")
+				)
+				(pin
+					(num "B")
+					(name "")
+					(type "input")
+				)
+				(pin
+					(num "C")
+					(name "")
+					(type "input")
+				)
+				(pin
+					(num "D")
+					(name "")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "mcu")
+			(part "xiao-ble")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "xiao-ble")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A2/0.02_H")
+					(type "bidirectional")
+				)
+				(pin
+					(num "2")
+					(name "A4/0.03_H")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "A10/0.28")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "A11/0.29")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "A8_SDA/0.04_H")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "A9_SCL/0.05_H")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "B8_TX/1.11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "B9_RX/1.12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "A7_SCK/1.13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "A5_MISO/1.14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "A6_MOSI/1.15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "3V3")
+					(type "power_out")
+				)
+				(pin
+					(num "13")
+					(name "GND")
+					(type "power_out")
+				)
+				(pin
+					(num "14")
+					(name "5V")
+					(type "power_out")
+				)
+				(pin
+					(num "15")
+					(name "A31_SWDIO")
+					(type "input")
+				)
+				(pin
+					(num "16")
+					(name "A30_SWCLK")
+					(type "input")
+				)
+				(pin
+					(num "17")
+					(name "RESET")
+					(type "input")
+				)
+				(pin
+					(num "18")
+					(name "GND")
+					(type "power_out")
+				)
+				(pin
+					(num "19")
+					(name "BAT")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "GND")
+					(type "power_out")
+				)
+				(pin
+					(num "21")
+					(name "NFC1/0.09_H")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "NFC2/0.10_H")
+					(type "bidirectional")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Mechanical")
+			(uri "${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym")
+		)
+		(library
+			(logical "Switch")
+			(uri "${KICAD10_SYMBOL_DIR}/Switch.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "BAT+_L")
+			(class "Default")
+			(node
+				(ref "PSW1")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "19")
+				(pinfunction "BAT_19")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "2")
+			(name "BAT+_R")
+			(class "Default")
+			(node
+				(ref "PSW2")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "19")
+				(pinfunction "BAT_19")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "3")
+			(name "COL0_L")
+			(class "Default")
+			(node
+				(ref "SWL1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL11")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL16")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "A8_SDA/0.04_H_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "4")
+			(name "COL0_R")
+			(class "Default")
+			(node
+				(ref "SWR1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR11")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR16")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "A8_SDA/0.04_H_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "5")
+			(name "COL1_L")
+			(class "Default")
+			(node
+				(ref "SWL12")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL7")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "A9_SCL/0.05_H_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "6")
+			(name "COL1_R")
+			(class "Default")
+			(node
+				(ref "SWR12")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR7")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "A9_SCL/0.05_H_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "7")
+			(name "COL2_L")
+			(class "Default")
+			(node
+				(ref "SWL13")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL17")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL8")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "A6_MOSI/1.15_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "COL2_R")
+			(class "Default")
+			(node
+				(ref "SWR13")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR17")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR8")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "A6_MOSI/1.15_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "COL3_L")
+			(class "Default")
+			(node
+				(ref "SWL14")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL18")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL9")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "A5_MISO/1.14_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "COL3_R")
+			(class "Default")
+			(node
+				(ref "SWR14")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR18")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR9")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "A5_MISO/1.14_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "11")
+			(name "COL4_L")
+			(class "Default")
+			(node
+				(ref "SWL10")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL15")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL19")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "A7_SCK/1.13_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "COL4_R")
+			(class "Default")
+			(node
+				(ref "SWR10")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR15")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR19")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "A7_SCK/1.13_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "GND_L")
+			(class "Default")
+			(node
+				(ref "BATGND1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "C")
+				(pintype "input")
+			)
+			(node
+				(ref "RSW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "GND_13")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U1")
+				(pin "18")
+				(pinfunction "GND_18")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U1")
+				(pin "20")
+				(pinfunction "GND_20")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "14")
+			(name "GND_R")
+			(class "Default")
+			(node
+				(ref "BATGND2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "J2")
+				(pin "C")
+				(pintype "input")
+			)
+			(node
+				(ref "RSW2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "GND_13")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U2")
+				(pin "18")
+				(pinfunction "GND_18")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U2")
+				(pin "20")
+				(pinfunction "GND_20")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "15")
+			(name "Net-(DL1-A)")
+			(class "Default")
+			(node
+				(ref "DL1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(DL2-A)")
+			(class "Default")
+			(node
+				(ref "DL2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "Net-(DL3-A)")
+			(class "Default")
+			(node
+				(ref "DL3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "Net-(DL4-A)")
+			(class "Default")
+			(node
+				(ref "DL4")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "Net-(DL5-A)")
+			(class "Default")
+			(node
+				(ref "DL5")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL5")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "Net-(DL6-A)")
+			(class "Default")
+			(node
+				(ref "DL6")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL6")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "Net-(DL7-A)")
+			(class "Default")
+			(node
+				(ref "DL7")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL7")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(DL8-A)")
+			(class "Default")
+			(node
+				(ref "DL8")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL8")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(DL9-A)")
+			(class "Default")
+			(node
+				(ref "DL9")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL9")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "Net-(DL10-A)")
+			(class "Default")
+			(node
+				(ref "DL10")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL10")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "Net-(DL11-A)")
+			(class "Default")
+			(node
+				(ref "DL11")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL11")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "Net-(DL12-A)")
+			(class "Default")
+			(node
+				(ref "DL12")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL12")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "Net-(DL13-A)")
+			(class "Default")
+			(node
+				(ref "DL13")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL13")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "Net-(DL14-A)")
+			(class "Default")
+			(node
+				(ref "DL14")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL14")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "Net-(DL15-A)")
+			(class "Default")
+			(node
+				(ref "DL15")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL15")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "Net-(DL16-A)")
+			(class "Default")
+			(node
+				(ref "DL16")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL16")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "Net-(DL17-A)")
+			(class "Default")
+			(node
+				(ref "DL17")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL17")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "Net-(DL18-A)")
+			(class "Default")
+			(node
+				(ref "DL18")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL18")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "Net-(DL19-A)")
+			(class "Default")
+			(node
+				(ref "DL19")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWL19")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "Net-(DR1-A)")
+			(class "Default")
+			(node
+				(ref "DR1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "Net-(DR2-A)")
+			(class "Default")
+			(node
+				(ref "DR2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "Net-(DR3-A)")
+			(class "Default")
+			(node
+				(ref "DR3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "37")
+			(name "Net-(DR4-A)")
+			(class "Default")
+			(node
+				(ref "DR4")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "38")
+			(name "Net-(DR5-A)")
+			(class "Default")
+			(node
+				(ref "DR5")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR5")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "39")
+			(name "Net-(DR6-A)")
+			(class "Default")
+			(node
+				(ref "DR6")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR6")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "40")
+			(name "Net-(DR7-A)")
+			(class "Default")
+			(node
+				(ref "DR7")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR7")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "Net-(DR8-A)")
+			(class "Default")
+			(node
+				(ref "DR8")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR8")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "42")
+			(name "Net-(DR9-A)")
+			(class "Default")
+			(node
+				(ref "DR9")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR9")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "43")
+			(name "Net-(DR10-A)")
+			(class "Default")
+			(node
+				(ref "DR10")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR10")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "44")
+			(name "Net-(DR11-A)")
+			(class "Default")
+			(node
+				(ref "DR11")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR11")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "45")
+			(name "Net-(DR12-A)")
+			(class "Default")
+			(node
+				(ref "DR12")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR12")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "46")
+			(name "Net-(DR13-A)")
+			(class "Default")
+			(node
+				(ref "DR13")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR13")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "47")
+			(name "Net-(DR14-A)")
+			(class "Default")
+			(node
+				(ref "DR14")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR14")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "48")
+			(name "Net-(DR15-A)")
+			(class "Default")
+			(node
+				(ref "DR15")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR15")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "49")
+			(name "Net-(DR16-A)")
+			(class "Default")
+			(node
+				(ref "DR16")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR16")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "50")
+			(name "Net-(DR17-A)")
+			(class "Default")
+			(node
+				(ref "DR17")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR17")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "51")
+			(name "Net-(DR18-A)")
+			(class "Default")
+			(node
+				(ref "DR18")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR18")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "52")
+			(name "Net-(DR19-A)")
+			(class "Default")
+			(node
+				(ref "DR19")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SWR19")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "53")
+			(name "RESET_L")
+			(class "Default")
+			(node
+				(ref "RSW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "17")
+				(pinfunction "RESET_17")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "54")
+			(name "RESET_R")
+			(class "Default")
+			(node
+				(ref "RSW2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "17")
+				(pinfunction "RESET_17")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "55")
+			(name "ROW0_L")
+			(class "Default")
+			(node
+				(ref "DL1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL4")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL5")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "A2/0.02_H_1")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "56")
+			(name "ROW0_R")
+			(class "Default")
+			(node
+				(ref "DR1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR4")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR5")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "A2/0.02_H_1")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "57")
+			(name "ROW1_L")
+			(class "Default")
+			(node
+				(ref "DL10")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL6")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL7")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL8")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL9")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "A4/0.03_H_2")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "58")
+			(name "ROW1_R")
+			(class "Default")
+			(node
+				(ref "DR10")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR6")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR7")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR8")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR9")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "A4/0.03_H_2")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "59")
+			(name "ROW2_L")
+			(class "Default")
+			(node
+				(ref "DL11")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL12")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL13")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL14")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL15")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "A10/0.28_3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "60")
+			(name "ROW2_R")
+			(class "Default")
+			(node
+				(ref "DR11")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR12")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR13")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR14")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR15")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "A10/0.28_3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "61")
+			(name "ROW3_L")
+			(class "Default")
+			(node
+				(ref "DL16")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL17")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL18")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DL19")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "A11/0.29_4")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "62")
+			(name "ROW3_R")
+			(class "Default")
+			(node
+				(ref "DR16")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR17")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR18")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DR19")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "A11/0.29_4")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "63")
+			(name "RX_L")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "B9_RX/1.12_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "64")
+			(name "RX_R")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "B")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "B9_RX/1.12_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "65")
+			(name "TX_L")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "B8_TX/1.11_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "66")
+			(name "TX_R")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "A")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "B8_TX/1.11_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "67")
+			(name "VBAT_L")
+			(class "Default")
+			(node
+				(ref "BAT+1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "PSW1")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "68")
+			(name "VBAT_R")
+			(class "Default")
+			(node
+				(ref "BAT+2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "PSW2")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "69")
+			(name "VCC_L")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "D")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "3V3_12")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "70")
+			(name "VCC_R")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "D")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "3V3_12")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "71")
+			(name "unconnected-(PSW1-A-Pad1)")
+			(class "Default")
+			(node
+				(ref "PSW1")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "72")
+			(name "unconnected-(PSW2-A-Pad1)")
+			(class "Default")
+			(node
+				(ref "PSW2")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "73")
+			(name "unconnected-(U1-5V-Pad14)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "5V_14")
+				(pintype "power_out+no_connect")
+			)
+		)
+		(net
+			(code "74")
+			(name "unconnected-(U1-A30_SWCLK-Pad16)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "A30_SWCLK_16")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "75")
+			(name "unconnected-(U1-A31_SWDIO-Pad15)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "A31_SWDIO_15")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "76")
+			(name "unconnected-(U1-NFC1{slash}0.09_H-Pad21)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "21")
+				(pinfunction "NFC1/0.09_H_21")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "77")
+			(name "unconnected-(U1-NFC2{slash}0.10_H-Pad22)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "22")
+				(pinfunction "NFC2/0.10_H_22")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "78")
+			(name "unconnected-(U2-5V-Pad14)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "5V_14")
+				(pintype "power_out+no_connect")
+			)
+		)
+		(net
+			(code "79")
+			(name "unconnected-(U2-A30_SWCLK-Pad16)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "16")
+				(pinfunction "A30_SWCLK_16")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "80")
+			(name "unconnected-(U2-A31_SWDIO-Pad15)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "A31_SWDIO_15")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "81")
+			(name "unconnected-(U2-NFC1{slash}0.09_H-Pad21)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "21")
+				(pinfunction "NFC1/0.09_H_21")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "82")
+			(name "unconnected-(U2-NFC2{slash}0.10_H-Pad22)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "22")
+				(pinfunction "NFC2/0.10_H_22")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+	)
+)

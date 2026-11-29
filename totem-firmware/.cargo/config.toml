@@ -1,0 +1,7 @@
+[build]
+target = "thumbv7em-none-eabihf"
+
+[target.thumbv7em-none-eabihf]
+# Only used with a debug probe (SWD). Default flashing goes through UF2, see justfile.
+runner = "probe-rs run --chip nRF52840_xxAA"
+rustflags = ["-C", "link-arg=-Tlink.x"]

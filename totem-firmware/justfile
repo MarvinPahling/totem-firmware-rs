@@ -1,0 +1,93 @@
+# TOTEM firmware (Seeed XIAO nRF52840, UF2 bootloader)
+
+set shell := ["bash", "-euo", "pipefail", "-c"]
+
+target := "thumbv7em-none-eabihf"
+# Binaries: totem-firmware (hello world), battery-test (BLE battery check)
+default_bin := "totem-firmware"
+zmk_dir := "../TOTEM/firmware/ZMK"
+
+default:
+    @just --list
+
+# Install the Rust target and helper tools
+setup:
+    rustup target add {{target}}
+
+# Build the release firmware
+build bin=default_bin:
+    cargo build --release --bin {{bin}}
+
+# Check the code (no linking)
+check:
+    cargo check --bins
+    cargo clippy --bins -- -D warnings
+
+# Show flash/RAM usage
+size bin=default_bin: (build bin)
+    rust-size target/{{target}}/release/{{bin}} 2>/dev/null || $(rustc --print sysroot)/lib/rustlib/*/bin/llvm-size target/{{target}}/release/{{bin}}
+
+# Build and convert the firmware to UF2
+uf2 bin=default_bin: (build bin)
+    uv run --script scripts/elf2uf2.py target/{{target}}/release/{{bin}} target/{{bin}}.uf2
+
+# Build and flash via the UF2 bootloader (auto-enters bootloader if our firmware is running)
+flash bin=default_bin: (uf2 bin)
+    just _flash-file target/{{bin}}.uf2
+
+# Restore the prebuilt ZMK firmware (side: left or right)
+restore-zmk side="left":
+    just _flash-file {{zmk_dir}}/totem_ble-zmk_{{side}}.uf2
+
+# Open the USB serial console of the running firmware
+monitor:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    port=$(just _port) || { echo "no TOTEM serial port found"; exit 1; }
+    echo "connecting to $port (Ctrl-C to quit)"
+    stty -f "$port" 115200
+    cat "$port"
+
+# Reboot into the UF2 bootloader via a 1200 baud touch
+bootloader:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    port=$(just _port) || { echo "no TOTEM serial port found: double-tap reset instead"; exit 1; }
+    stty -f "$port" 1200 || true
+    echo "sent 1200 baud touch to $port"
+
+# Flash with a debug probe (SWD) instead of UF2
+flash-probe:
+    cargo run --release
+
+# --- helpers ---------------------------------------------------------------
+
+[private]
+_port:
+    @ioreg -p IOUSB -l | rg -q '"USB Product Name" = "TOTEM Rust' && ls /dev/cu.usbmodem* 2>/dev/null | head -1 | rg .
+
+[private]
+_volume:
+    @for v in /Volumes/*/; do \
+        [ -f "$v/INFO_UF2.TXT" ] && rg -qi 'nrf52840' "$v/INFO_UF2.TXT" && echo "${v%/}" && break; \
+    done | rg .
+
+[private]
+_flash-file file:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    vol=$(just _volume) || true
+    if [ -z "$vol" ]; then
+        just bootloader 2>/dev/null || echo ">>> Double-tap the reset button on the XIAO to enter the UF2 bootloader."
+        for _ in $(seq 1 60); do
+            vol=$(just _volume) && break || true
+            sleep 1
+        done
+    fi
+    [ -n "$vol" ] || { echo "UF2 bootloader volume not found"; exit 1; }
+    echo "bootloader volume: $vol"
+    head -n 3 "$vol/INFO_UF2.TXT"
+    # The board resets as soon as the last block arrives, so cp may report an error.
+    cp -X "{{file}}" "$vol/" 2>/dev/null || true
+    sync
+    echo "flashed {{file}}"
