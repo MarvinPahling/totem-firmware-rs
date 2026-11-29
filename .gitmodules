@@ -1,3 +1,4 @@
 [submodule "TOTEM"]
 	path = TOTEM
 	url = git@github.com:GEIGEIGEIST/TOTEM.git
+	ignore = untracked
