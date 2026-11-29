@@ -18,8 +18,16 @@ setup:
 build bin=default_bin:
     cargo build --release --bin {{bin}}
 
+# Run hardware-free core tests
+test:
+    cd ../totem-core && cargo test
+
 # Check the code (no linking)
 check:
+    cargo fmt --check
+    cd ../totem-core && cargo fmt --check
+    cd ../totem-core && cargo clippy --all-targets -- -D warnings
+    cd ../totem-core && cargo check --target {{target}}
     cargo check --bins
     cargo clippy --bins -- -D warnings
 
